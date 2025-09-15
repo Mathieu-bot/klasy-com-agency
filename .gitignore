@@ -1,0 +1,22 @@
+/node_modules
+
+# Next.js build output
+/.next/
+/out/
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# Tooling and editor
+.vercel
+.turbo
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
