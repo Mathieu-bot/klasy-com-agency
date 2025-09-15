@@ -1,0 +1,134 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated color tokens to match KlasyCom brand colors */
+  --background: #ffffff;
+  --foreground: #3b0f0f;
+  --card: #f8f4e3;
+  --card-foreground: #3b0f0f;
+  --popover: #f8f4e3;
+  --popover-foreground: #3b0f0f;
+  --primary: #631e1e;
+  --primary-foreground: #ffffff;
+  --secondary: #f2c94c;
+  --secondary-foreground: #3b0f0f;
+  --muted: #f8f4e3;
+  --muted-foreground: #3b0f0f;
+  --accent: #f2c94c;
+  --accent-foreground: #3b0f0f;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #e0e0e0;
+  --input: #ffffff;
+  --ring: #f2c94c;
+  --chart-1: #631e1e;
+  --chart-2: #f2c94c;
+  --chart-3: #3b0f0f;
+  --chart-4: #f8f4e3;
+  --chart-5: #e0e0e0;
+  --radius: 0.5rem;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #3b0f0f;
+  --sidebar-primary: #631e1e;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f2c94c;
+  --sidebar-accent-foreground: #3b0f0f;
+  --sidebar-border: #e0e0e0;
+  --sidebar-ring: #f2c94c;
+}
+
+.dark {
+  /* Updated dark mode colors to maintain brand consistency */
+  --background: #3b0f0f;
+  --foreground: #ffffff;
+  --card: #631e1e;
+  --card-foreground: #ffffff;
+  --popover: #631e1e;
+  --popover-foreground: #ffffff;
+  --primary: #f2c94c;
+  --primary-foreground: #3b0f0f;
+  --secondary: #631e1e;
+  --secondary-foreground: #ffffff;
+  --muted: #631e1e;
+  --muted-foreground: #ffffff;
+  --accent: #f2c94c;
+  --accent-foreground: #3b0f0f;
+  --destructive: #be123c;
+  --destructive-foreground: #ffffff;
+  --border: #631e1e;
+  --input: #631e1e;
+  --ring: #f2c94c;
+  --chart-1: #f2c94c;
+  --chart-2: #631e1e;
+  --chart-3: #ffffff;
+  --chart-4: #f8f4e3;
+  --chart-5: #e0e0e0;
+  --sidebar: #3b0f0f;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #f2c94c;
+  --sidebar-primary-foreground: #3b0f0f;
+  --sidebar-accent: #631e1e;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #631e1e;
+  --sidebar-ring: #f2c94c;
+}
+
+@theme inline {
+  /* Added custom fonts for Baumans and Poppins */
+  --font-baumans: "Baumans", cursive;
+  --font-poppins: "Poppins", sans-serif;
+  --font-sans: var(--font-poppins);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  /* Added custom font classes for Baumans headings */
+  .font-baumans {
+    font-family: var(--font-baumans);
+  }
+}
