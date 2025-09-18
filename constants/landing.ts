@@ -90,3 +90,22 @@ export const why: WhyItem[] = [
     icon: Award,
   },
 ]
+
+export const headerLinks = [
+  {
+    text: "Accueil",
+    link: "#home"
+  },
+  {
+    text: "Nos Services & Réalisations",
+    link: "#services"
+  },
+  {
+    text: "Pourquoi nous choisir ?",
+    link: "#why"
+  },
+  {
+    text: "Nous contacter",
+    link: "#contact"
+  }
+]
