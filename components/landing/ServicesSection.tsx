@@ -53,10 +53,10 @@ export default function ServicesSection({ onSelectProject }: ServicesSectionProp
                     <Button className="w-full mt-4">Voir nos réalisations →</Button>
                   </DialogTrigger>
                   <DialogContent className="max-w-4xl max-h-[80vh] overflow-y-auto">
-                    <DialogHeader>
+                    <DialogHeader className="sticky top-0 bg-background p-4">
                       <DialogTitle className="font-baumans">Réalisations - Sites web & Applications</DialogTitle>
                     </DialogHeader>
-                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div className="grid md:grid-cols-2 gap-4">
                       {portfolio.web.map((project) => (
                         <Card
                           key={project.id}
@@ -113,7 +113,7 @@ export default function ServicesSection({ onSelectProject }: ServicesSectionProp
                     <Button className="w-full mt-4">Voir nos réalisations →</Button>
                   </DialogTrigger>
                   <DialogContent className="max-w-4xl max-h-[80vh] overflow-y-auto">
-                    <DialogHeader>
+                    <DialogHeader className="sticky top-0 bg-background p-4">
                       <DialogTitle className="font-baumans">Réalisations - Communication visuelle</DialogTitle>
                     </DialogHeader>
                     <div className="grid md:grid-cols-2 gap-4">
@@ -170,7 +170,7 @@ export default function ServicesSection({ onSelectProject }: ServicesSectionProp
                     <Button className="w-full mt-4">Voir nos réalisations →</Button>
                   </DialogTrigger>
                   <DialogContent className="max-w-4xl max-h-[80vh] overflow-y-auto">
-                    <DialogHeader>
+                    <DialogHeader className="sticky top-0 bg-background p-4">
                       <DialogTitle className="font-baumans">Réalisations - Marketing & Social Media</DialogTitle>
                     </DialogHeader>
                     <div className="grid md:grid-cols-2 gap-4">
